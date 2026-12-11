@@ -1,30 +1,43 @@
-# Personal Portfolio
+# Hello, I'm Eloy
 
-A responsive, static portfolio website built with HTML, CSS, and vanilla JavaScript.
+**Data Scientist · Machine Learning Researcher · Computational Scientist**
 
-## Local preview
+I work at the intersection of data science, machine learning research, and computational science. With a background in physics, I'm interested in mathematical modeling, biologically inspired learning systems, and scientific machine learning.
 
-Open `index.html` in your browser. For a local development server, run:
+My work ranges from developing machine learning solutions for real-world problems to building computational models from their mathematical foundations.
 
-```bash
-python -m http.server 8000
-```
+### Portfolio
 
-Then visit `http://localhost:8000`.
+Explore my work, background, and selected projects:
 
-## Deploy with GitHub Pages
+**[poppinelo.github.io/PoppinElo](https://poppinelo.github.io/PoppinElo/)**
 
-1. Push these files to the `main` branch of the `PoppinElo/PoppinElo` repository.
-2. Open the repository's **Settings → Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select branch `main` and folder `/ (root)`, then save.
-5. GitHub Pages will publish the site at `https://poppinelo.github.io/`.
+### Selected Projects
 
-## Before publishing
+| Project | Description |
+|---|---|
+| [Credit Risk Evaluation](https://github.com/PoppinElo/kaggle-credit-risk) | Credit risk classification for the I2A2 Peru Kaggle competition. Achieved 2nd place with a score of 0.68441. |
+| [ds-lib-v2](https://github.com/PoppinElo/ds-lib-v2) | A Python toolkit for reproducible machine learning experimentation, feature analysis, and model evaluation. |
+| [mini_kan](https://github.com/PoppinElo/mini_kan) | A modular toolkit for building customizable Kolmogorov-Arnold Networks. |
+| [Lagrangian KAN](https://github.com/PoppinElo/lagrangian_kan) | Exploring symbolic learning and physical system modeling using Kolmogorov-Arnold Networks. |
+| [Spiking Neuron Project](https://github.com/PoppinElo/SpikingNeuronProject) | Mathematical modeling of spiking neurons and temporal pattern learning through STDP. |
+| [QM9: Kernel Models vs. SchNet](https://github.com/PoppinElo/qm9-kernel-vs-schnet) | Benchmarking physics-inspired molecular interaction models and cross-dataset generalization. |
 
-- Review all project descriptions and employment details.
-- Add a profile image only if desired.
-- Add a public contact email only if you want it displayed.
-- Update the content as project results and details are refined.
+### Technical Interests
 
-The site currently uses Google Fonts. A system-font fallback is defined in the stylesheet.
+- **Machine Learning:** Deep Learning, PyTorch, TensorFlow, Computer Vision, NLP.
+- **Data Science:** Python, Pandas, NumPy, SciPy, SQL, Statistical Modeling.
+- **Scientific Computing:** C++, CUDA, Parallel Computing, Symbolic Algebra.
+- **Mathematical Modeling:** Computational Physics, Computational Neuroscience, Scientific Machine Learning.
+
+### Background
+
+- **Data Scientist** — Tecno Creditos S.A.C.
+- **Machine Learning Researcher** — Cortical Inc.
+- **Physics** — National University of Engineering (Universidad Nacional de Ingeniería), Lima, Peru.
+
+### Connect
+
+- [LinkedIn](https://www.linkedin.com/)
+- [GitHub](https://github.com/PoppinElo)
+- [Portfolio](https://poppinelo.github.io/PoppinElo/)

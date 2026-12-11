@@ -1,0 +1,731 @@
+
+/* Hybrid Tech Editorial — warm, restrained visual system */
+:root {
+  --bg: #F5F1E8;
+  --surface: #FFFEFA;
+  --surface-2: #EEE9DF;
+  --line: #DED8CC;
+  --text: #252724;
+  --muted: #666A68;
+  --dim: #89877F;
+  --blue: #405C75;
+  --violet: #71879A;
+  --green: #718477;
+  --mono: "IBM Plex Mono", "DM Mono", monospace;
+  --sans: "Manrope", sans-serif;
+  --serif: "DM Serif Display", Georgia, serif;
+}
+
+html { scroll-padding-top: 90px; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+}
+.page-grid { display: none; }
+.section-shell, .site-header { width: min(1160px, calc(100% - 64px)); }
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: rgba(245, 241, 232, .94);
+}
+.brand-mark { color: var(--text); }
+.brand-mark span { color: var(--blue); }
+.brand-name { color: #555B5D; }
+.navigation a { color: var(--muted); }
+.navigation a:hover, .navigation a.active { color: var(--blue); }
+.navigation .nav-contact {
+  color: var(--blue);
+  border-color: #BFC8CC;
+  border-radius: 2px;
+}
+.nav-contact span, .button span { color: var(--blue); }
+.menu-toggle { color: var(--text); }
+
+.hero {
+  min-height: 610px;
+  padding-top: 92px;
+  padding-bottom: 76px;
+  grid-template-columns: 1.12fr .88fr;
+}
+.eyebrow {
+  color: var(--blue);
+  letter-spacing: .13em;
+}
+.status-dot {
+  background: var(--green);
+  box-shadow: none;
+}
+h1 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: clamp(62px, 7.5vw, 94px);
+  font-weight: 400;
+  letter-spacing: -.045em;
+  line-height: .98;
+}
+.hero-role {
+  color: #454C4D;
+  font-size: 14px;
+  line-height: 1.9;
+}
+.hero-role span { color: var(--blue); }
+.hero-intro {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.95;
+}
+.button {
+  border-radius: 2px;
+  padding: 12px 17px;
+}
+.button-primary {
+  background: var(--blue);
+  color: #FFFEFA;
+}
+.button-primary span { color: #E7EEF2; }
+.button-secondary {
+  border: 1px solid #C9C5BB;
+  color: var(--text);
+}
+.button:hover { transform: translateY(-2px); }
+.hero-meta { color: var(--dim); }
+.hero-meta i { background: var(--green); }
+.hero-index { color: var(--dim); }
+
+/* Replace the former orbital illustration with a compact information panel. */
+.hero-visual {
+  height: auto;
+  min-height: 330px;
+  max-width: 420px;
+  padding: 26px 28px;
+  display: block;
+  justify-self: end;
+  align-self: center;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.hero-visual::before { display: none; }
+.orbit, .visual-core, .visual-node { display: none; }
+.visual-label {
+  position: static;
+  color: var(--dim);
+  font: 9px var(--mono);
+  letter-spacing: .11em;
+}
+.label-top {
+  display: flex;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+.label-top span { color: var(--blue); }
+.label-bottom {
+  justify-content: flex-start;
+  gap: 8px;
+  padding-top: 18px;
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  font-size: 8px;
+}
+.label-bottom span:nth-child(even) { color: var(--blue); }
+
+/* The panel labels become a neat list rather than decorative graphic labels. */
+.hero-visual .label-bottom {
+  display: block;
+  line-height: 1.8;
+}
+.hero-visual .label-bottom span { display: inline; }
+.hero-visual .label-bottom span:nth-child(even) { padding: 0 5px; }
+
+.focus-section, .experience-section, .projects-section,
+.skills-section, .education-section { padding-top: 108px; }
+
+.section-heading h2, .contact-inner h2 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: clamp(38px, 4.6vw, 58px);
+  font-weight: 400;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+h2 em { color: var(--blue); font-style: italic; }
+.section-aside { color: var(--muted); }
+
+.focus-grid { gap: 16px; }
+.focus-card {
+  min-height: 270px;
+  padding: 27px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.focus-card.featured-card {
+  background: #EAEFF0;
+  border-color: #C7D0D2;
+}
+.card-number { color: var(--dim); }
+.focus-icon { color: var(--blue); }
+.focus-card h3 { color: var(--text); }
+.focus-card p { color: var(--muted); }
+.card-foot { color: var(--blue); }
+.about-note {
+  border-left-color: var(--blue);
+}
+.note-mark { color: var(--blue); font-family: var(--serif); }
+.about-note p { color: var(--muted); }
+
+.timeline { border-color: var(--line); }
+.timeline-item { border-color: var(--line); }
+.timeline-date { color: var(--dim); }
+.timeline-title h3 { color: var(--text); }
+.company { color: var(--blue); }
+.company span { color: var(--dim); }
+.timeline-tag {
+  border-color: #C9C5BB;
+  color: var(--blue);
+}
+.timeline-content > p { color: var(--muted); }
+.timeline-content ul { color: #555D5C; }
+.timeline-content li::marker { color: var(--blue); }
+.small-note { color: var(--dim); }
+
+.group-label { color: #555D5C; }
+.group-label span { color: var(--blue); }
+.project-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  transition: transform .2s, border-color .2s, box-shadow .2s;
+}
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: #AABAC2;
+  background: var(--surface);
+  box-shadow: 0 10px 28px rgba(46, 54, 54, .07);
+}
+.project-large { background: #EAEFF0; }
+.project-large:hover { background: #EAEFF0; }
+.project-type { color: var(--blue); }
+.arrow { color: var(--blue); }
+.project-card h3 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: -.025em;
+}
+.project-card p { color: var(--muted); }
+.project-tags span {
+  color: #52616A;
+  border-color: #D7D5CC;
+  background: rgba(255, 254, 250, .55);
+}
+
+.skills-grid {
+  border-color: var(--line);
+}
+.skill-block {
+  border-color: var(--line);
+  background: rgba(255, 254, 250, .45);
+}
+.skill-index { color: var(--blue); }
+.skill-block h3 { color: var(--text); }
+.skill-block p { color: var(--muted); }
+.skill-block small { color: var(--dim); }
+
+.education-layout {
+  border-color: var(--line);
+}
+.edu-kicker { color: var(--blue); }
+.education-main h3 {
+  color: var(--text);
+  font-family: var(--serif);
+  font-size: 36px;
+  font-weight: 400;
+}
+.education-main p { color: var(--muted); }
+.edu-location { color: var(--dim); }
+.edu-row { border-color: var(--line); }
+.edu-row > span { color: var(--blue); }
+.edu-row p { color: var(--muted); }
+.edu-row strong { color: var(--text); }
+
+.contact-section {
+  background: #E8EDEB;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.contact-inner h2 { color: var(--text); }
+.contact-copy { color: var(--muted); }
+.contact-links a {
+  color: var(--blue);
+  border-bottom-color: #9BAEB8;
+}
+.contact-links span { color: var(--blue); }
+
+.site-footer { border-top: 1px solid var(--line); }
+.footer-note, .footer-copy { color: var(--dim); }
+
+@media (max-width: 850px) {
+  .hero { grid-template-columns: 1fr .78fr; }
+  .hero-visual { transform: none; }
+}
+@media (max-width: 650px) {
+  .navigation {
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .hero { display: flex; }
+  .hero-visual {
+    align-self: stretch;
+    width: 100%;
+    max-width: none;
+    min-height: 0;
+    margin: 30px 0 0;
+    padding: 22px;
+    transform: none;
+  }
+  .hero-index { color: var(--dim); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+.research-list {
+  list-style: none;
+  counter-reset: research;
+  margin: 0;
+  padding: 8px 0 2px;
+}
+.research-list li {
+  counter-increment: research;
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 12px;
+  align-items: baseline;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 600;
+}
+.research-list li::before {
+  content: "0" counter(research);
+  color: var(--blue);
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+}
+.research-list li:last-child { border-bottom: 0; }
+
+/* ==========================================
+   TYPOGRAPHY — Modern Editorial
+   ========================================== */
+
+:root {
+  --mono: "DM Mono", monospace;
+  --sans: "Manrope", sans-serif;
+  --serif: "Newsreader", Georgia, serif;
+}
+
+/* Main heading */
+h1 {
+  font-family: var(--serif);
+  font-size: clamp(58px, 7.2vw, 88px);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  line-height: 1.02;
+}
+
+/* Hero content */
+.hero-role {
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.hero-intro {
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+/* Section headings */
+.section-heading h2,
+.contact-inner h2 {
+  font-family: var(--serif);
+  font-size: clamp(40px, 4.5vw, 52px);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.12;
+}
+
+/* General text */
+body {
+  font-size: 16px;
+}
+
+.section-aside,
+.focus-card p,
+.about-note p,
+.timeline-content > p,
+.timeline-content ul,
+.project-card p,
+.skill-block p,
+.education-main p,
+.edu-row p,
+.contact-copy {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* Navigation */
+.navigation a {
+  font-size: 15px;
+}
+
+/* Focus cards */
+.focus-card h3 {
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+/* Experience */
+.timeline-title h3 {
+  font-size: 23px;
+  line-height: 1.35;
+}
+
+.timeline-content li {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Projects */
+.project-card h3 {
+  font-family: var(--serif);
+  font-size: 29px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.project-card p {
+  font-size: 16px;
+}
+
+.project-tags span {
+  font-size: 13px;
+}
+
+/* Skills */
+.skill-block h3 {
+  font-size: 19px;
+}
+
+.skill-block p {
+  font-size: 16px;
+}
+
+.skill-block small {
+  font-size: 13px;
+}
+
+/* Education */
+.education-main h3 {
+  font-family: var(--serif);
+  font-size: 38px;
+}
+
+.edu-row p {
+  font-size: 16px;
+}
+
+/* Monospaced elements */
+.eyebrow,
+.visual-label,
+.card-number,
+.timeline-date,
+.timeline-tag,
+.group-label,
+.project-type,
+.skill-index,
+.edu-kicker,
+.edu-row > span,
+.hero-meta,
+.hero-index,
+.footer-note,
+.footer-copy {
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+/* Research panel */
+.research-list li {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.research-list li::before {
+  font-size: 11px;
+}
+
+/* ==========================================
+   RESPONSIVE TYPOGRAPHY
+   ========================================== */
+
+@media (max-width: 850px) {
+
+  h1 {
+    font-size: clamp(54px, 8vw, 72px);
+  }
+
+  .section-heading h2,
+  .contact-inner h2 {
+    font-size: 42px;
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  h1 {
+    font-size: 48px;
+  }
+
+  .hero-role {
+    font-size: 18px;
+  }
+
+  .hero-intro {
+    font-size: 16px;
+  }
+
+  .section-heading h2,
+  .contact-inner h2 {
+    font-size: 36px;
+  }
+
+  .focus-card h3,
+  .timeline-title h3 {
+    font-size: 20px;
+  }
+
+  .focus-card p,
+  .timeline-content > p,
+  .timeline-content ul,
+  .project-card p,
+  .skill-block p,
+  .education-main p,
+  .edu-row p,
+  .contact-copy {
+    font-size: 16px;
+  }
+
+  .project-card h3 {
+    font-size: 25px;
+  }
+
+  .education-main h3 {
+    font-size: 32px;
+  }
+
+  .research-list li {
+    font-size: 16px;
+  }
+
+}
+
+/* ==========================================
+   TYPOGRAPHY REFINEMENTS
+   ========================================== */
+
+/* Section identifiers: 01 / OVERVIEW */
+.section-label,
+.section-kicker {
+  font-size: 14px;
+  letter-spacing: .13em;
+}
+
+/* Subsection labels: 01 DATA SCIENCE & MACHINE LEARNING */
+.group-label {
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: .04em;
+}
+
+/* Experience dates */
+.timeline-date {
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+
+/* Experience position */
+.timeline-title h3 {
+  font-family: var(--sans);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* Company and location */
+.company {
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* Consistent card titles */
+.focus-card h3,
+.project-card h3,
+.skill-block h3 {
+  font-family: var(--sans);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.4;
+}
+
+/* Mobile adjustments */
+@media (max-width: 650px) {
+
+  .section-label,
+  .section-kicker {
+    font-size: 13px;
+  }
+
+  .group-label {
+    font-size: 13px;
+  }
+
+  .timeline-date {
+    font-size: 12px;
+  }
+
+  .timeline-title h3 {
+    font-size: 21px;
+  }
+
+  .company {
+    font-size: 16px;
+  }
+
+  .focus-card h3,
+  .project-card h3,
+  .skill-block h3 {
+    font-size: 19px;
+  }
+
+}
+
+/* ==========================================
+   FINAL TYPOGRAPHY REFINEMENTS
+   ========================================== */
+
+/* Section identifiers: 01 / OVERVIEW */
+.section-heading .eyebrow,
+.contact-inner > .eyebrow {
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: .13em;
+}
+
+/* Project category labels */
+.group-label {
+  font-family: var(--mono);
+  font-size: 16px;
+  letter-spacing: .035em;
+}
+
+/* Experience dates */
+.timeline-date {
+  font-family: var(--mono);
+  font-size: 15px;
+  letter-spacing: .04em;
+}
+
+/* Job positions */
+.timeline-title h3 {
+  font-family: var(--sans);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+/* Company and location */
+.company {
+  font-family: var(--sans);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.company span {
+  font-size: inherit;
+  font-weight: 400;
+}
+
+/* Consistent typography across cards */
+.focus-card h3,
+.project-card h3,
+.skill-block h3 {
+  font-family: var(--sans);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+}
+
+/* Responsive adjustments */
+@media (max-width: 650px) {
+
+  .section-heading .eyebrow,
+  .contact-inner > .eyebrow {
+    font-size: 13px;
+  }
+
+  .group-label {
+    font-size: 13px;
+  }
+
+  .timeline-date {
+    font-size: 13px;
+  }
+
+  .timeline-title h3 {
+    font-size: 22px;
+  }
+
+  .company {
+    font-size: 16px;
+  }
+
+  .focus-card h3,
+  .project-card h3,
+  .skill-block h3 {
+    font-size: 19px;
+  }
+
+}
+
+.note-mark-close {
+  display: block;
+  text-align: right;
+  margin-top: 8px;
+}
+
+.about-note p {
+  position: relative;
+}
+
+.note-mark-close {
+  display: inline-block;
+  margin-left: 3px;
+  vertical-align: baseline;
+}
+
+.about-note {
+  position: relative;
+  padding-bottom: 30px;
+}
+
+.note-mark-close {
+  position: absolute;
+  right: -36px;
+  bottom: 0;
+  display: block;
+  line-height: 1;
+}

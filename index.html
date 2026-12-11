@@ -4,12 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Kevin Juan R. — Data Scientist, Machine Learning Researcher, and Computational Scientist.">
-  <meta name="theme-color" content="#0b0e14">
+  <meta name="theme-color" content="#F5F1E8">
   <title>Kevin Juan R. — Scientific Computing & Machine Learning</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style-overrides.css">
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
@@ -33,7 +34,7 @@
         <p class="eyebrow"><span class="status-dot"></span> DATA · LEARNING · COMPUTATION</p>
         <h1>Kevin Juan R.</h1>
         <p class="hero-role">Data Scientist <span>/</span> Machine Learning Researcher <span>/</span> Computational Scientist</p>
-        <p class="hero-intro">I work at the intersection of data science, machine learning research, and computational science. With a background in physics, I build data-driven solutions and explore computational models grounded in mathematical and scientific principles.</p>
+        <p class="hero-intro">I work at the intersection of data science, machine learning research, and computational science. My background in physics drives my interest in mathematical modeling, biologically inspired learning systems, and scientific machine learning.</p>
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore projects <span>↘</span></a>
           <a class="button button-secondary" href="https://www.linkedin.com/in/kevin-juan-r-997530117/" target="_blank" rel="noreferrer">Connect on LinkedIn <span>↗</span></a>
@@ -43,17 +44,21 @@
           <span class="mono">PYTHON · C++ · CUDA · PYTORCH</span>
         </div>
       </div>
-      <div class="hero-visual" aria-label="Abstract scientific visualization">
-        <div class="visual-label label-top">COMPUTATIONAL METHODS <span>01 — 03</span></div>
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-        <div class="visual-core"><span>∫</span><small>MODEL<br>THE SYSTEM</small></div>
-        <div class="visual-node node-one"></div>
-        <div class="visual-node node-two"></div>
-        <div class="visual-node node-three"></div>
-        <div class="visual-label label-bottom"><span>MATHEMATICS</span><span>→</span><span>MODELS</span><span>→</span><span>APPLICATIONS</span></div>
-      </div>
+      <aside class="hero-visual" aria-label="Research interests">
+
+        <div class="visual-label label-top">
+          RESEARCH INTERESTS
+          <span>01 — 04</span>
+        </div>
+
+        <ol class="research-list">
+          <li>Machine Learning</li>
+          <li>Computational Neuroscience</li>
+          <li>Scientific Computing</li>
+          <li>Mathematical Modeling</li>
+        </ol>
+
+      </aside>
       <div class="hero-index mono">PORTFOLIO / 2026</div>
     </section>
 
@@ -85,6 +90,7 @@
       <div class="about-note">
         <span class="note-mark">“</span>
         <p>My background in physics shapes how I approach machine learning: starting from the structure of a problem, developing useful mathematical representations, and testing models through computation.</p>
+        <span class="note-mark note-mark-close">”</span>
       </div>
     </section>
 
@@ -119,7 +125,6 @@
           </div>
         </article>
       </div>
-      <p class="small-note">Experience descriptions are concise summaries; project-specific technical details will be expanded over time.</p>
     </section>
 
     <section class="section-shell projects-section" id="projects">
@@ -133,13 +138,14 @@
           <a class="project-card project-large" href="https://github.com/PoppinElo/kaggle-credit-risk" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">END-TO-END DATA SCIENCE</span><span class="arrow">↗</span></div>
             <h3>Credit Risk<br>Evaluation</h3>
-            <p>Credit risk classification for the I2A2 Peru Kaggle competition, covering PostgreSQL data engineering, Metabase exploration, feature engineering, cross-validation, and model evaluation.</p>
+            <span class="project-type">2ND PLACE · KAGGLE COMPETITION</span>
+            <p>End-to-end credit risk classification for the I2A2 Peru Kaggle competition. Combined PostgreSQL data engineering, extensive categorical feature engineering, feature selection, and complementary Logistic Regression models to achieve <strong>2nd place with a score of 0.68441</strong>.</p>
             <div class="project-tags"><span>Python</span><span>PostgreSQL</span><span>Scikit-learn</span><span>Metabase</span></div>
           </a>
           <a class="project-card" href="https://github.com/PoppinElo/ds-lib-v2" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">PYTHON LIBRARY</span><span class="arrow">↗</span></div>
             <h3>ds-lib-v2</h3>
-            <p>A lightweight library for reproducible cross-validation, model evaluation, feature importance, feature selection, and visualization.</p>
+            <p>A reusable Python toolkit developed from scratch for machine learning experimentation, featuring reproducible cross-validation, feature ablation, model evaluation, feature selection, and visualization workflows.</p>
             <div class="project-tags"><span>Python</span><span>ML Evaluation</span><span>Tooling</span></div>
           </a>
         </div>
@@ -150,13 +156,13 @@
           <a class="project-card" href="https://github.com/PoppinElo/mini_kan" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">IMPLEMENTATION</span><span class="arrow">↗</span></div>
             <h3>mini_kan</h3>
-            <p>A simple, modular, and readable implementation of Kolmogorov-Arnold Networks.</p>
+            <p>A modular toolkit for building customizable Kolmogorov-Arnold Networks, featuring functional weights, configurable mathematical bases, flexible architectures, specialized regularization, symbolic representations, and model interpretability tools.</p>
             <div class="project-tags"><span>KAN</span><span>PyTorch</span><span>Python</span></div>
           </a>
           <a class="project-card" href="https://github.com/PoppinElo/lagrangian_kan" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">SCIENTIFIC MODELING</span><span class="arrow">↗</span></div>
             <h3>Lagrangian KAN</h3>
-            <p>Exploring KAN architectures to regress Lagrangian formulations for the simple pendulum and harmonic oscillator.</p>
+            <p>Investigating KANs for learning Lagrangian formulations of physical systems. Compared against MLP-based models on the simple pendulum and harmonic oscillator, exploring symbolic recovery, phase-space reconstruction, and generalization across initial conditions.</p>
             <div class="project-tags"><span>KAN</span><span>Classical Mechanics</span><span>Model Discovery</span></div>
           </a>
         </div>
@@ -167,13 +173,13 @@
           <a class="project-card" href="https://github.com/PoppinElo/SpikingNeuronProject" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">COMPUTATIONAL NEUROSCIENCE</span><span class="arrow">↗</span></div>
             <h3>Spiking Neuron Project</h3>
-            <p>Exploring temporal pattern learning through Spike Response Model dynamics and Spike-Timing-Dependent Plasticity (STDP).</p>
+            <p>A biologically inspired spiking neuron model exploring temporal pattern learning through SRM/LIF dynamics and STDP. Introduces a mathematical reformulation separating membrane and synaptic potential components to derive computationally efficient algebraic updates.</p>
             <div class="project-tags"><span>Neuroscience</span><span>Neural Dynamics</span><span>STDP</span></div>
           </a>
           <a class="project-card" href="https://github.com/PoppinElo/qm9-kernel-vs-schnet" target="_blank" rel="noreferrer">
             <div class="project-top"><span class="project-type">MOLECULAR MODELING</span><span class="arrow">↗</span></div>
             <h3>Kernel Models vs. SchNet</h3>
-            <p>Comparing two custom pairwise molecular interaction models against SchNet for molecular energy prediction using QM9 and PC9.</p>
+            <p>Benchmarking two physics-inspired pairwise molecular interaction models against SchNet on QM9 and PC9. Investigates whether simpler energy-based formulations can improve interpretability and cross-dataset generalization, with substantially lower MAE degradation under distribution shift.</p>
             <div class="project-tags"><span>Scientific ML</span><span>QM9</span><span>SchNet</span><span>PyTorch</span></div>
           </a>
         </div>
