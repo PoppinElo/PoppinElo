@@ -1,4 +1,4 @@
-# Hello, I'm Eloy
+# Hello, I'm Kevin
 
 **Data Scientist · Machine Learning Researcher · Computational Scientist**
 
